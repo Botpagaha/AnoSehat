@@ -1,0 +1,29 @@
+<svg width="160" height="36" viewBox="0 0 160 36" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7a0"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon box 36x36 rounded -->
+  <rect x="0" y="0" width="36" height="36" rx="9" fill="url(#iconGrad)"/>
+
+  <!-- Leaf body -->
+  <path d="M18 7 C18 7 28 10 28 18 C28 24.5 23.5 28 18 28 C12.5 28 8 24.5 8 18 C8 10 18 7 18 7 Z" fill="#ffffff" opacity="0.95"/>
+  <!-- Center vein -->
+  <line x1="18" y1="28" x2="18" y2="16" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
+  <!-- Left vein -->
+  <path d="M18 20 C15.5 17.5 12 17 10 18.5" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <!-- Right vein -->
+  <path d="M18 24 C20.5 21.5 24 21 26 22.5" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Plus badge top-right -->
+  <circle cx="29" cy="7" r="6" fill="#ffffff"/>
+  <rect x="27.5" y="4.5" width="3" height="5" rx="1.5" fill="#16a34a"/>
+  <rect x="26" y="6" width="6" height="3" rx="1.5" fill="#16a34a"/>
+
+  <!-- Wordmark -->
+  <text x="45" y="24" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#e8eaf0" letter-spacing="-0.3">Ano</text>
+  <text x="84" y="24" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#4ade80" letter-spacing="-0.3">Sehat</text>
+</svg>

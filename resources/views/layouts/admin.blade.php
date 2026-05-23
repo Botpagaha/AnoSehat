@@ -243,12 +243,12 @@
 
 {{-- Sidebar --}}
 <aside class="sidebar">
-    <div class="sidebar-brand">
-        <div class="logo">A</div>
-        <div>
-            <span>AnoSehat</span>
-            <small>Admin Panel</small>
-        </div>
+    <div class="sidebar-brand" style="gap:0; flex-direction:column; align-items:flex-start; padding:16px 20px;">
+    <img src="{{ asset('images/anosehat-logo-sidebar.svg') }}"
+         alt="AnoSehat"
+         height="40"
+         style="display:block; margin-bottom:4px;">
+    <small style="font-size:10px; color:var(--muted); font-weight:500; padding-left:2px;">Admin Panel</small>
     </div>
 
     <nav>

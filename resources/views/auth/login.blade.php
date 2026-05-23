@@ -67,18 +67,9 @@
         }
 
         .brand {
-            display: flex; align-items: center; gap: 10px;
+            display: flex; align-items: center;
             margin-bottom: 32px;
         }
-        .brand-logo {
-            width: 36px; height: 36px;
-            background: var(--accent);
-            border-radius: 10px;
-            display: flex; align-items: center; justify-content: center;
-            font-weight: 800; font-size: 16px; color: #000;
-        }
-        .brand-name { font-size: 18px; font-weight: 700; }
-        .brand-sub  { font-size: 11px; color: var(--muted); }
 
         h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
         .subtitle { font-size: 13px; color: var(--muted); margin-bottom: 28px; }
@@ -151,11 +142,10 @@
 <body>
 <div class="card">
     <div class="brand">
-        <div class="brand-logo">A</div>
-        <div>
-            <div class="brand-name">AnoSehat</div>
-            <div class="brand-sub">Sistem Rekomendasi Menu Sehat</div>
-        </div>
+        <img src="{{ asset('images/anosehat-logo-navbar.svg') }}"
+             alt="AnoSehat"
+             height="36"
+             style="display:block">
     </div>
 
     <h1>Selamat Datang</h1>

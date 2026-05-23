@@ -32,7 +32,7 @@
                 <option value="makan_malam">Makan Malam (~{{ round($profil->kebutuhan_kalori*0.30) }} kkal)</option>
                 <option value="snack">Snack (~{{ round($profil->kebutuhan_kalori*0.10) }} kkal)</option>
             </select>
-            <button type="submit" class="btn btn-primary">🔍 Hitung Rekomendasi SAW</button>
+            <button type="submit" class="btn btn-primary">Hitung Rekomendasi SAW</button>
         </form>
     </div>
 </div>
@@ -40,7 +40,6 @@
 {{-- Hasil rekomendasi hari ini --}}
 @if($rekomendasiHariIni->isEmpty())
 <div style="text-align:center;padding:48px;color:var(--muted)">
-    <div style="font-size:48px;margin-bottom:12px">🍽️</div>
     <p style="font-size:15px">Belum ada rekomendasi hari ini. Klik tombol di atas!</p>
 </div>
 @else

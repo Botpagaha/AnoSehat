@@ -66,8 +66,10 @@
 <body>
 <nav class="navbar">
     <a href="{{ route('user.dashboard') }}" class="navbar-brand">
-        <div class="brand-logo">A</div>
-        <span class="brand-name">AnoSehat</span>
+    <img src="{{ asset('images/anosehat-logo-navbar.svg') }}"
+         alt="AnoSehat"
+         height="36"
+         style="display:block">
     </a>
     <div class="nav-links">
         <a href="{{ route('user.dashboard') }}" class="nav-link {{ request()->routeIs('user.dashboard') ? 'active' : '' }}">Dashboard</a>
